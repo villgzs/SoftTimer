@@ -1,6 +1,5 @@
 #include "SoftTimer.h"
 
-unsigned long now, previous;
 unsigned int  pwm1pin = 4, pwm2pin = 2;
 unsigned int  pwmlevel, pwmperiod;
 
